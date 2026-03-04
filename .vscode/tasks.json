@@ -1,0 +1,19 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Retail Dashboard",
+			"type": "shell",
+			"command": "E:/EMiniconda3/envs/y_dtale/python.exe -m streamlit run app.py",
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Streamlit Retail Dashboard",
+			"type": "shell",
+			"command": "cmd /c \"E:\\EMiniconda3\\envs\\y_dtale\\python.exe -m streamlit run app.py\"",
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}
