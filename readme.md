@@ -20,7 +20,7 @@ This project looks at one full year of real sales data from an online gift and h
 | Number of customers | ~4,300 unique shoppers |
 | Products on offer | ~3,600 different items |
 
----
+![Dashboard Overview](https://github.com/muhammad102331-hash/Retail_sales/blob/main/retail_sales.png)
 
 ## 1. 📈 When Does the Store Make Its Money?
 
@@ -137,3 +137,4 @@ Customers were grouped into five types based on how recently they bought, how of
 - **Data:** UK-based online gift & home décor retailer, Dec 2010 – Dec 2011
 - **Dashboard:** Built with Python and Streamlit for interactive exploration
 - **Author:** Syed Muhammad Ali | March 2026
+
